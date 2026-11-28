@@ -11,7 +11,7 @@ Full-Stack Developer and CSE student at NxtWave CCBP 4.0, building web apps and 
 | [To_do_list_application](https://github.com/narunsenthilkumar/To_do_list_application) | Offline-first productivity suite (Taskora) for web, Android, and desktop | React, React Native, Expo, Electron | https://todo-list-application-js.vercel.app |
 | [ResQMeal](https://github.com/narunsenthilkumar/ResQMeal) | Surplus food redistribution with AI food-vision scanning and QR verification | React Native, TypeScript, Firebase, Gemini Vision | — |
 | [mcp-learning-path-demo](https://github.com/narunsenthilkumar/mcp-learning-path-demo) | Personalized learning paths using Model Context Protocol | Python, Streamlit, MCP | https://mcp-learning-path-demogit-94sxivjqkbdxohqfdgflsu.streamlit.app/ |
-| [Portfolio_website](https://github.com/narunsenthilkumar/Portfolio_website) | Interactive 3D developer portfolio | React, TypeScript, Vite, TailwindCSS, Framer Motion, Spline | https://6a5fb5680ccbeba4ed82b824--narun-portfolio.netlify.app/ |
+| [Portfolio_website](https://github.com/narunsenthilkumar/Portfolio_website) | Interactive 3D developer portfolio | React, TypeScript, Vite, TailwindCSS, Framer Motion, Spline | https://narun-portfolio.vercel.app/ |
 
 ## Tech stack
 
@@ -32,4 +32,4 @@ Full-Stack Developer and CSE student at NxtWave CCBP 4.0, building web apps and 
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/narunjs23
-- Portfolio: https://6a5fb5680ccbeba4ed82b824--narun-portfolio.netlify.app/
+- Portfolio: https://narun-portfolio.vercel.app/
